@@ -1,0 +1,28 @@
+{
+  "taiex_close": {
+    "official": [
+      {
+        "name": "TWSE Official HTML",
+        "type": "official_html",
+        "url": ""
+      },
+      {
+        "name": "TWSE Official CSV",
+        "type": "official_csv",
+        "url": ""
+      }
+    ],
+    "backup": [
+      {
+        "name": "Yahoo Finance",
+        "type": "reliable_backup",
+        "url": ""
+      },
+      {
+        "name": "Investing",
+        "type": "reliable_backup",
+        "url": ""
+      }
+    ]
+  }
+}
